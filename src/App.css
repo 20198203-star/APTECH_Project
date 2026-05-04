@@ -1,0 +1,48 @@
+* {
+    margin: 10px;
+    font-family: Arial;
+    padding: 15px;
+  }
+  
+  
+  h1 {
+    margin-left: 40px;
+  }
+  
+  
+  h2 {
+    margin-left:50px;
+  }
+  
+  
+  
+  
+  p{
+    margin-left: 50px;
+  }
+  
+  
+  input{
+    width: 300px;
+    height: 40px;
+    margin-left: 60px;
+    margin-bottom: 50px;
+  }
+  
+  
+  textarea{
+    margin-left: 60px;
+    margin-bottom: 50px;
+    width: 400px;
+    height: 200px;
+  }
+  
+  
+  button{
+    background-color: #354f52;
+    color: white;
+  }
+  
+  
+  
+  
